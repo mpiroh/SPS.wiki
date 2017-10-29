@@ -17,4 +17,16 @@ _Yukihiro Matsumoto_
 * menej rozšírený jazyk oproti napríklad Perlu
 * nedostatok slovenskej dokumentácie
 
-##
+## Verzia
+Aktuálna verzia 2.4
+
+**Nové vlastnosti:**
+* metóda `Regexp#match?` funguje rýchlejšie
+* metódy `Array#min` a `Array#max` fungujú rýchlejšie
+* pridaná metóda `#sum`
+
+     napr. `[1, 2, 3, 4, 5].sum   # = 15`
+* pridaná metóda `#digits`
+
+     napr. `123.digits   # = [3, 2, 1]`
+* dátové typy `Fixnum` a `Bignum` spojené do nového typu `Integer`
