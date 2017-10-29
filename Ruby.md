@@ -30,3 +30,30 @@ Aktuálna verzia 2.4
 
      napr. `123.digits   # = [3, 2, 1]`
 * dátové typy `Fixnum` a `Bignum` spojené do nového typu `Integer`
+
+## Aritmetické operácie
+
+```ruby
+puts 6 + 4
+puts 6 - 4
+puts 6 * 4
+puts 6 / 4
+puts 6 % 4
+```
+
+## Konštanty
+
+```ruby
+KONSTANTA_1 = 3.14
+KONSTANTA_2 = 1.6
+```
+
+## Komentáre
+```ruby
+# Klasický komentár
+=begin
+multi
+riadkový
+komentár
+=end
+```
