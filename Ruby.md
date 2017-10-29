@@ -16,3 +16,5 @@ _Yukihiro Matsumoto_
 * nižšia rýchlosť oproti kompilovaným jazykom
 * menej rozšírený jazyk oproti napríklad Perlu
 * nedostatok slovenskej dokumentácie
+
+##
