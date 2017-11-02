@@ -41,6 +41,16 @@ puts 6 / 4
 puts 6 % 4
 ```
 
+## Logické operácie
+
+```ruby
+puts 3 < 4
+puts 3 > 4
+puts 3 == 4
+puts 3 != 4
+puts 3 <=> 4
+```
+
 ## Konštanty
 
 ```ruby
@@ -56,4 +66,29 @@ multi
 riadkový
 komentár
 =end
+```
+
+## Podmienky
+```ruby
+a = 10
+b = 2
+if (a >= 3) && (b >= 2)
+  puts "Good"
+else
+  puts "Bad"
+end
+
+unless a > 5
+  puts "Good"
+else
+  puts "Bad"
+end
+
+# podmienka do výstupu, ktorý to spracuje
+size = 500
+puts "It is big." if size > 400
+
+# skrátený if else
+a = 10
+(a > 5) ? puts("Good") : puts("Bad")
 ```
