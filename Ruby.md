@@ -125,3 +125,21 @@ numbers.each do |number|
   puts number
 end
 ```
+
+## Načítavanie vstupu
+```ruby
+str = gets.chomp
+puts "Input string: #{str}"
+
+i = gets.to_i
+puts "Input number: #{i}"
+```
+
+## Funkcie
+```ruby
+def sucet(x, y)
+  return x + y
+end
+
+puts sucet(3, 6)
+```
