@@ -92,3 +92,14 @@ puts "It is big." if size > 400
 a = 10
 (a > 5) ? puts("Good") : puts("Bad")
 ```
+
+## Cykly
+```ruby
+x = 1
+loop do
+  puts x
+  x += 1
+
+  break if x >= 10
+end
+```
