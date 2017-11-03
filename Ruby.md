@@ -102,4 +102,26 @@ loop do
 
   break if x >= 10
 end
+
+x = 1
+while x < 10
+  puts x
+  x += 1
+end
+
+# cyklus od 0 do 10
+for i in 0..10
+  puts i
+end
+
+# cyklus od 0 do 10
+(0..10).each do |i|
+  puts "#{i}"
+end
+
+# for-each
+numbers = [0,4,1,7,8,3,2]
+numbers.each do |number|
+  puts number
+end
 ```
