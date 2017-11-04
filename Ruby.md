@@ -258,3 +258,10 @@ loop {
   end
 }
 ```
+
+# Úlohy
+1. Načítajte číslo zo vstupu. Ak to číslo bude kladné, vypíšte, že je kladné. Ak bude záporné, vypíšte, že je záporné.
+2. Vytvorte funkciu, ktorá 10 krát vypíše zadaný text zo vstupu.
+3. Vytvorte funkciu na výpočet faktoriálu. Ak bude vstup záporný, vyhoďte vlastnú výnimku.
+4. Vytvorte funkciu, ktorá načíta dáta zo zadaného súboru a vypíše počet slov a počet písmen v danom súbore.
+5. Vytvorte chatovací klient/server program. Klienti sa budú pripájať na server a správou "LOGIN meno" sa zaregistrujú. Správy od iných klientov sa budú zobrazovať v tvare "meno: správa". Na odhlásenie sa použije správa "LOGOUT".
