@@ -234,3 +234,27 @@ loop do
    client.close
 end
 ```
+### Chat
+```ruby
+# klient
+require 'socket'
+
+loop do
+  socket = TCPSocket.open('localhost', 8085)
+  msg = gets
+  socket.puts(msg)
+end
+
+# server
+require 'socket'
+
+server = TCPServer.open(8085)
+puts "server running..."
+loop {
+  Thread.start(server.accept) do |client|
+    while line = client.gets
+      puts line
+    end
+  end
+}
+```
