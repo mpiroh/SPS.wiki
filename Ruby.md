@@ -134,6 +134,11 @@ end
   puts "#{i}"
 end
 
+# cyklus od 1 do 5
+5.times do
+  puts "Hello"
+end
+
 # for-each
 numbers = [0,4,1,7,8,3,2]
 numbers.each do |number|
