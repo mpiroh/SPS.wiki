@@ -68,6 +68,21 @@ komentár
 =end
 ```
 
+## Reťazce
+```ruby
+# môžme pouťiž " alebo ', ale v '' nefunguje interpolácia ani spätné lomítka
+x = 10
+puts "String #{x + 5} \n\n"
+puts 'String #{x + 5} \n\n'
+
+str1 = "Abc"
+str2 = "Hello"
+str3 = "Goodbye"
+puts "#{str1} #{str2} #{str3}"
+
+puts "Abcdef".start_with?("Abc")
+```
+
 ## Podmienky
 ```ruby
 a = 10
@@ -142,4 +157,42 @@ def sucet(x, y)
 end
 
 puts sucet(3, 6)
+```
+
+## Výnimky
+```ruby
+def divide(x, y)
+  begin
+    return x / y
+  rescue
+    puts "You can't divide by 0"
+  end
+end
+puts divide(5, 0)
+ 
+
+def check_size(size)
+  raise "Too big." if size > 1000
+end
+ 
+begin
+  check_size(1000)
+rescue => e
+  puts e.message  
+end
+```
+
+## Súbory
+```ruby
+f = File.new("file.txt", "w")
+f.puts("Bla bla bla")
+f.close
+
+data = File.read("file.txt")
+puts "File data: " + data
+```
+
+## Vlákna
+```ruby
+
 ```
