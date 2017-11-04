@@ -199,5 +199,38 @@ puts "File data: " + data
 
 ## Vlákna
 ```ruby
+thr = Thread.new {
+  loop do
+    puts "I am a new thread"
+    sleep(1)
+  end
+}
 
+loop do
+  puts "I am main thread"
+  sleep(0.5)
+end
+thr.join
+```
+## Sokety
+```ruby
+# jednoduchý klient
+require 'socket'
+
+s = TCPSocket.open("localhost", 8080)
+while line = s.gets
+   puts line
+end
+s.close
+
+# jednoduchý server
+require 'socket'
+
+server = TCPServer.open(8080)
+loop do
+   client = server.accept
+   client.puts(Time.now)
+   client.puts "Closing the connection. Bye!"
+   client.close
+end
 ```
