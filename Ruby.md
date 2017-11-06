@@ -68,6 +68,22 @@ komentár
 =end
 ```
 
+## Polia
+```ruby
+array_1 = Array.new
+array_2 = Array.new(5)
+array_3 = Array.new(5, "empty")
+array_4 = [1,"two",3,5.5]
+ 
+puts array_1
+puts array_2
+puts array_3
+puts array_4
+
+# indexy začínaju od 0
+puts array_4[2]
+```
+
 ## Reťazce
 ```ruby
 # môžme pouťiž " alebo ', ale v '' nefunguje interpolácia ani spätné lomítka
@@ -81,6 +97,8 @@ str3 = "Goodbye"
 puts "#{str1} #{str2} #{str3}"
 
 puts "Abcdef".start_with?("Abc")
+
+puts "A ab abc abcd abcde".split
 ```
 
 ## Podmienky
