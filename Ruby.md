@@ -217,7 +217,7 @@ thr.join
 # jednoduchý klient
 require 'socket'
 
-s = TCPSocket.open("localhost", 8080)
+s = TCPSocket.open("localhost", 3000)
 while line = s.gets
    puts line
 end
@@ -226,7 +226,7 @@ s.close
 # jednoduchý server
 require 'socket'
 
-server = TCPServer.open(8080)
+server = TCPServer.open(3000)
 loop do
    client = server.accept
    client.puts(Time.now)
