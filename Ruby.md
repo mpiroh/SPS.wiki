@@ -82,6 +82,14 @@ puts array_4
 
 # indexy začínaju od 0
 puts array_4[2]
+
+array_4.push(100)
+puts array_4
+
+puts array_4.include?("two")
+
+array_4.delete_at(1)
+puts array_4
 ```
 
 ## Reťazce
