@@ -131,7 +131,7 @@ end
 
 # cyklus od 0 do 10
 (0..10).each do |i|
-  puts "#{i}"
+  puts i
 end
 
 # cyklus od 1 do 5
