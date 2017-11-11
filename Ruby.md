@@ -174,7 +174,7 @@ end
 
 ## Načítavanie vstupu
 ```ruby
-str = gets.chomp
+str = gets
 puts "Input string: #{str}"
 
 i = gets.to_i
