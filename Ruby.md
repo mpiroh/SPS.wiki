@@ -106,6 +106,8 @@ puts "#{str1} #{str2} #{str3}"
 
 puts "Abcdef".start_with?("Abc")
 
+puts "Abcdef".size
+
 puts "A ab abc abcd abcde".split
 ```
 
