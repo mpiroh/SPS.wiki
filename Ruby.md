@@ -236,7 +236,7 @@ thr = Thread.start do
   end
 end
 
-5.times do
+loop do
   puts "I am main thread"
   sleep(0.5)
 end
