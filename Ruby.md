@@ -30,6 +30,9 @@ Aktuálna verzia 2.4
      napr. `123.digits   # = [3, 2, 1]`
 * dátové typy `Fixnum` a `Bignum` spojené do nového typu `Integer`
 
+## Inštalácia ruby
+https://rubyinstaller.org/downloads/
+
 ## Aritmetické operácie
 
 ```ruby
