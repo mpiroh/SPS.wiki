@@ -98,8 +98,8 @@ puts array_4
 ```ruby
 # môžme pouťiž " alebo ', ale v '' nefunguje interpolácia ani spätné lomítka
 x = 10
-puts "String #{x + 5} \n\n"
-puts 'String #{x + 5} \n\n'
+puts "String #{x} \n\n"
+puts 'String #{x} \n\n'
 
 str1 = "Abc"
 str2 = "Hello"
