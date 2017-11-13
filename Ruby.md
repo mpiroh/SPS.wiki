@@ -231,13 +231,13 @@ puts "File data: " + data
 ```ruby
 thr = Thread.start do
   loop do
-    puts "I am a new thread"
+    puts "new thread"
     sleep(1)
   end
 end
 
 loop do
-  puts "I am main thread"
+  puts "MAIN THREAD"
   sleep(0.5)
 end
 thr.join
