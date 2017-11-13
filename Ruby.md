@@ -7,7 +7,7 @@ Ruby je interpretovaný skriptovací programovací jazyk. Vďaka svojmu jednoduc
 _Yukihiro Matsumoto_
 
 ## Výhody
-* jednoduchá a ľahko naučiteľná syntax
+* jednoduchý a ľahko naučiteľný syntax
 * plná podpora objektovo orientovaného programovania
 * regulárne výrazy
 * možnosť písať GUI alebo webové aplikácie
@@ -15,7 +15,6 @@ _Yukihiro Matsumoto_
 ## Nevýhody
 * nižšia rýchlosť oproti kompilovaným jazykom
 * menej rozšírený jazyk oproti napríklad Perlu
-* nedostatok slovenskej dokumentácie
 
 ## Verzia
 Aktuálna verzia 2.4
